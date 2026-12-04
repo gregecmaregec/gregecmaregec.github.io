@@ -25,10 +25,10 @@
           </li>
           {% assign portfolio_projects = site.data.portfolio | sort: "importance" %}
           {% for project in portfolio_projects %}
-            <li class="nav-item {% if page.permalink == project.url %}active{% endif %}">
-              <a class="nav-link" href="{{ project.url | relative_url }}">
+            <li class="nav-item {% if project.url and page.permalink == project.url %}active{% endif %}">
+              <a class="nav-link" href="{% if project.redirect %}{{ project.redirect }}{% else %}{{ project.url | relative_url }}{% endif %}">
                 {{- project.title -}}
-                {% if page.permalink == project.url %}<span class="sr-only">(current)</span>{% endif %}
+                {% if project.url and page.permalink == project.url %}<span class="sr-only">(current)</span>{% endif %}
               </a>
             </li>
           {% endfor %}
