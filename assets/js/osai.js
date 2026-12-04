@@ -77,7 +77,7 @@ document.addEventListener('DOMContentLoaded', function() {
       messageHistory.push({ role: "assistant", content: responseData.trim() });
     })
     .catch(error => {
-      appendToOutput('Error', error.message + '\n\n <a href="https://gregormihelac.com/osai-error/">experiencing issues?</a>', true);
+      appendToOutput('Error', error.message + '\n\n <a href="/osai-error/">experiencing issues?</a>', true);
     })
     .finally(() => {
       // Hide loader and enable input
@@ -108,7 +108,7 @@ document.addEventListener('DOMContentLoaded', function() {
       // Create link element for the error link
       if (linkText && linkText.includes('<a href')) {
         const linkElement = document.createElement('a');
-        linkElement.href = "https://gregormihelac.com/osai-error/";
+        linkElement.href = "/osai-error/";
         linkElement.textContent = "experiencing issues?";
         outputBox.appendChild(linkElement);
       }

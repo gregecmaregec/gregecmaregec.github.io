@@ -14,8 +14,7 @@
   The first row is loaded eagerly: a lazy image cannot be found by the preload
   scanner, so the browser has to finish layout before it even starts the fetch,
   which is what makes above-the-fold images visibly pop in. Everything below the
-  fold stays lazy. portfolio.md then holds the grid until these eager images
-  have decoded, so the cards arrive complete.
+  fold stays lazy.
 {%- endcomment -%}
 
 {%- assign bg_base = project.bg_img | remove: '.jpg' | remove: '.jpeg' | remove: '.png' | remove: '.tiff' | remove: '.gif' -%}

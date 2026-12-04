@@ -1,8 +1,2 @@
-<!-- Bootsrap & MDB scripts -->
-<script src="{{ '/assets/js/bootstrap.bundle.min.js' | relative_url }}"></script>
-<!-- <script src="{{ '/assets/js/mdb.min.js' | relative_url }}"></script> -->
-<script
-  src="https://cdn.jsdelivr.net/npm/mdbootstrap@{{ site.mdb.version }}/js/mdb.min.js"
-  integrity="{{ site.mdb.integrity.js }}"
-  crossorigin="anonymous"
-></script>
+<!-- Bootstrap scripts -->
+<script defer src="{{ '/assets/js/bootstrap.bundle.min.js' | relative_url | bust_file_cache }}"></script>

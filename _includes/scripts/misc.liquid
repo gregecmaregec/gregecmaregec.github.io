@@ -1,12 +1,12 @@
 {% if site.enable_tooltips %}
   <!-- Enable Tooltips -->
   <script type="text/javascript">
-    $(function () {
-      $('[data-toggle="tooltip"]').tooltip();
+    document.addEventListener("DOMContentLoaded", function () {
+      if (window.jQuery) $('[data-toggle="tooltip"]').tooltip();
     });
   </script>
 {% endif %}
-{% if site.enable_medium_zoom %}
+{% if site.enable_medium_zoom or page.medium_zoom %}
   <!-- Medium Zoom JS -->
   <script
     defer
@@ -28,9 +28,11 @@
 {% endif %}
 
 <!-- Load Common JS -->
-<script src="{{ '/assets/js/no_defer.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/js/no_defer.js' | relative_url | bust_file_cache }}"></script>
 <script defer src="{{ '/assets/js/common.js' | relative_url | bust_file_cache }}"></script>
 <script defer src="{{ '/assets/js/copy_code.js' | relative_url | bust_file_cache }}" type="text/javascript"></script>
 
-<!-- Jupyter Open External Links New Tab -->
-<script defer src="{{ '/assets/js/jupyter_new_tab.js' | relative_url | bust_file_cache }}"></script>
+{% if page.jupyter %}
+  <!-- Jupyter Open External Links New Tab -->
+  <script defer src="{{ '/assets/js/jupyter_new_tab.js' | relative_url | bust_file_cache }}"></script>
+{% endif %}

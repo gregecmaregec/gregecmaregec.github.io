@@ -32,13 +32,7 @@
 
 <!-- Bootstrap & MDB -->
 <link rel="stylesheet" href="{{ '/assets/css/bootstrap.min.css' | relative_url | bust_file_cache }}">
-<!-- <link rel="stylesheet" href="{{ '/assets/css/mdb.min.css' | relative_url | bust_file_cache }}"> -->
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/mdbootstrap@{{ site.mdb.version }}/css/mdb.min.css"
-  integrity="{{ site.mdb.integrity.css }}"
-  crossorigin="anonymous"
->
+<link rel="stylesheet" href="{{ '/assets/css/mdb.min.css' | relative_url | bust_file_cache }}">
 
 <!-- Bootstrap Table -->
 {% if page.pretty_table %}
@@ -58,7 +52,9 @@
      carries the accented characters only, and its unicode-range already keeps
      it off the pages that never need it. -->
 <link rel="preload" as="font" type="font/woff2" href="{{ '/assets/fonts/roboto/roboto-latin.woff2' | relative_url }}" crossorigin>
-<link defer rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}">
+{% if site.orcid_id or site.scholar_userid or site.semanticscholar_id or site.publons_id or site.lattes_id or site.osf_id or site.research_gate_profile or site.scopus_id or site.dblp_url or site.zotero_username %}
+  <link defer rel="stylesheet" href="{{ '/assets/css/academicons.min.css' | relative_url | bust_file_cache }}">
+{% endif %}
 
 <!-- Code Syntax Highlighting -->
 <link

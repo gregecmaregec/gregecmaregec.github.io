@@ -2,13 +2,13 @@
 
 layout: philosophy
 permalink: /philosophy/
-title: Observations
+title: observations
 description: some observations on the way things seem to be
 nav: true
 nav_order: 5
 
 ---
-### Some observations on the way things are
+### Observations
 
 <br>
 <br>

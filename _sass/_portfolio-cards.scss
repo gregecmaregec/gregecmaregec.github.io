@@ -258,13 +258,6 @@ html[data-theme="light"] .pf-grid {
   opacity: 0.03;
 }
 
-// Held by script until the above-the-fold images have decoded, so the cards
-// arrive complete rather than filling in. `visibility` rather than `display`
-// keeps the layout reserved, so revealing shifts nothing.
-.pf-grid--holding {
-  visibility: hidden;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .pf-card,
   .pf-card__screen,

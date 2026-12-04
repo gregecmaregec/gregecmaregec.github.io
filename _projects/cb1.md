@@ -41,7 +41,7 @@ I grew up in a small village in Slovenia.<br>
 • Google Developer Groups on Campus Mannheim – main Tech Lead, host of programming lectures<br><br>
 • Mannheim Investment Club (MIC) – member of the education and investment teams, host of finance lectures<br><br>
 • [ITFA EL Trade Financier of the year 2024](https://www.linkedin.com/posts/itfa-org_annualconference-cyprus-itfacyprus2024-activity-7240387292995977216-ai-y/) award in Cyprus, sponsored by Africa Global Trade Finance<br><br>
-• Built an [end-to-end encrypted AI chat tool](https://gregormihelac.com/osai/), serving private inference from a locally configured server setup. Note: it is not always available, due to the server also being my personal PC. Also: the API I built serving from gmserver.xyz is most likely blocked from your company devices.<br><br>
+• Built an [end-to-end encrypted AI chat tool](https://mihelac.com/osai/), serving private inference from a locally configured server setup. Note: it is not always available, due to the server also being my personal PC. Also: the API I built serving from gmserver.xyz is most likely blocked from your company devices.<br><br>
 • Improved German to fluent level (C1), started to learn Spanish, and Chinese at a conversational level.<br><br>
 • Fishing my master’s studies a semester earlier than the standard period of study (in March 2025).<br>
 
